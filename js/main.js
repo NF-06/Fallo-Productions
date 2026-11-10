@@ -134,8 +134,8 @@ const PROJECTS = [
     category: "Theatre",
     services: ["Lighting design", "audio production", "technical project planning"],
     description: {
-      no: "lysdesign og lydteknikk for første teaterproduksjonen til nedbrutt",
-      en: "lighting design and audio design for Nedbrutt's first theatre production",
+      no: "Lysdesign og lydteknikk for første teaterproduksjonen til nedbrutt",
+      en: "Lighting design and audio design for Nedbrutt's first theatre production",
     },
     photos: 3,
     featured: true,
