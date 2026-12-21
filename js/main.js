@@ -159,35 +159,35 @@ const PROJECTS = [
     featured: true,
   },
   {
-    id: "RockyHorror",
+    id: "RHS",
     title: "Rocky Horror Show",
     year: 2026,
-    venue: "", // TODO
-    client: "", // TODO
-    photographer: "", // who took the photos, e.g. "Ola Nordmann"
+    venue: "Mjøndalen Samfunnshus", // TODO
+    client: "Nedbrutt", // TODO
+    photographer: "John-Olav Kvarme & Renate Eli Lillebuen Kvarme", // who took the photos, e.g. "Ola Nordmann"
     category: "Theatre",
     services: ["Lighting design"],
     description: {
-      no: "", // TODO
-      en: "", // TODO
+      no: "Fullstendig prosjektering og lysdesign av Rocky Horror Show", // TODO
+      en: "Full technical production and lighting design of Rocky Horror Show", // TODO
     },
-    photos: 1, // put photos in images/projects/RockyHorror/ as 1.jpg, 2.jpg ...
-    featured: false, // set to true once photos are added
+    photos: 12, // put photos in images/projects/RHS/ as 1.jpg, 2.jpg ...
+    featured: true, // set to true once photos are added
   },
   {
     id: "JulPaaManetoppen",
     title: "Jul på månetoppen",
     year: 2026,
-    venue: "", // TODO
-    client: "", // TODO
+    venue: "Arbeideren i Hokksund", // TODO
+    client: "Hokksund Byteater Jr", // TODO
     photographer: "", // who took the photos, e.g. "Ola Nordmann"
     category: "Theatre",
     services: ["Lighting design"],
     description: {
-      no: "", // TODO
-      en: "", // TODO
+      no: "Fullstendig prosjektering og lysdesign av Jul på månetoppen", // TODO
+      en: "Full Technical production and lighting design of jul på månetoppen", // TODO
     },
-    photos: 1, // put photos in images/projects/JulPaaManetoppen/ as 1.jpg, 2.jpg ...
+    photos: 12, // put photos in images/projects/JulPaaManetoppen/ as 1.jpg, 2.jpg ...
     featured: false, // set to true once photos are added
   },
 ];
