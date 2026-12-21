@@ -158,6 +158,38 @@ const PROJECTS = [
     photos: 1,
     featured: true,
   },
+  {
+    id: "RockyHorror",
+    title: "Rocky Horror Show",
+    year: 2026,
+    venue: "", // TODO
+    client: "", // TODO
+    photographer: "", // who took the photos, e.g. "Ola Nordmann"
+    category: "Theatre",
+    services: ["Lighting design"],
+    description: {
+      no: "", // TODO
+      en: "", // TODO
+    },
+    photos: 1, // put photos in images/projects/RockyHorror/ as 1.jpg, 2.jpg ...
+    featured: false, // set to true once photos are added
+  },
+  {
+    id: "JulPaaManetoppen",
+    title: "Jul på månetoppen",
+    year: 2026,
+    venue: "", // TODO
+    client: "", // TODO
+    photographer: "", // who took the photos, e.g. "Ola Nordmann"
+    category: "Theatre",
+    services: ["Lighting design"],
+    description: {
+      no: "", // TODO
+      en: "", // TODO
+    },
+    photos: 1, // put photos in images/projects/JulPaaManetoppen/ as 1.jpg, 2.jpg ...
+    featured: false, // set to true once photos are added
+  },
 ];
 
 /* ---------- helpers ---------- */
