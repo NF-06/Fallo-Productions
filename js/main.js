@@ -25,6 +25,38 @@
 
 const PROJECTS = [
   {
+    id: "JulPaaManetoppen",
+    title: "Jul på månetoppen",
+    year: 2026,
+    venue: "Arbeideren i Hokksund",
+    client: "Hokksund Byteater Jr",
+    photographer: "", // who took the photos, e.g. "Ola Nordmann"
+    category: "Theatre",
+    services: ["Lighting design"],
+    description: {
+      no: "Fullstendig prosjektering og lysdesign av Jul på månetoppen",
+      en: "Full technical production and lighting design of Jul på månetoppen",
+    },
+    photos: 14,
+    featured: true,
+  },
+  {
+    id: "RHS",
+    title: "Rocky Horror Show",
+    year: 2026,
+    venue: "Mjøndalen Samfunnshus",
+    client: "Nedbrutt",
+    photographer: "John-Olav Kvarme & Renate Eli Lillebuen Kvarme", // who took the photos, e.g. "Ola Nordmann"
+    category: "Theatre",
+    services: ["Lighting design"],
+    description: {
+      no: "Fullstendig prosjektering og lysdesign av Rocky Horror Show",
+      en: "Full technical production and lighting design of Rocky Horror Show",
+    },
+    photos: 17,
+    featured: true,
+  },
+  {
     id: "Addams",
     title: "Addams Family",
     year: 2026,
@@ -156,38 +188,6 @@ const PROJECTS = [
       en: "Lights for band, church",
     },
     photos: 1,
-    featured: true,
-  },
-  {
-    id: "RHS",
-    title: "Rocky Horror Show",
-    year: 2026,
-    venue: "Mjøndalen Samfunnshus",
-    client: "Nedbrutt",
-    photographer: "John-Olav Kvarme & Renate Eli Lillebuen Kvarme", // who took the photos, e.g. "Ola Nordmann"
-    category: "Theatre",
-    services: ["Lighting design"],
-    description: {
-      no: "Fullstendig prosjektering og lysdesign av Rocky Horror Show",
-      en: "Full technical production and lighting design of Rocky Horror Show",
-    },
-    photos: 17,
-    featured: true,
-  },
-  {
-    id: "JulPaaManetoppen",
-    title: "Jul på månetoppen",
-    year: 2026,
-    venue: "Arbeideren i Hokksund",
-    client: "Hokksund Byteater Jr",
-    photographer: "", // who took the photos, e.g. "Ola Nordmann"
-    category: "Theatre",
-    services: ["Lighting design"],
-    description: {
-      no: "Fullstendig prosjektering og lysdesign av Jul på månetoppen",
-      en: "Full technical production and lighting design of Jul på månetoppen",
-    },
-    photos: 14,
     featured: true,
   },
 ];
