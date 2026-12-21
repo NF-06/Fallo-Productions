@@ -140,6 +140,7 @@ const I18N = {
       "Theatrical lighting design": "Teaterlysdesign",
       "Technical Project management": "Teknisk prosjektledelse",
       "audio production": "Lydproduksjon",
+      "technical project planning": "Teknisk prosjektplanlegging",
       "Outdoor custom stage": "Utendørs spesialbygd scene",
     },
   },

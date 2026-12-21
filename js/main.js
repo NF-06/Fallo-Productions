@@ -65,11 +65,11 @@ const PROJECTS = [
     venue: "Gateway Studios Drammen",
     client: "Gateway Studios",
     photographer: "", // who took the photos, e.g. "Ola Nordmann"
-    category: "Conferance",
+    category: "Conference",
     services: ["Live Lighting design"],
     description: {
       no: "Konferanselys for et publikum som sitter rundt scenen",
-      en: "Conferance lights for audience surrounding stage",
+      en: "Conference lighting for an audience surrounding the stage",
     },
     photos: 2,
     featured: true,
@@ -77,7 +77,7 @@ const PROJECTS = [
 
   {
     id: "Spamalot",
-    title: "Monthy python's Spamalot",
+    title: "Monty Python's Spamalot",
     year: 2025,
     venue: "Mjøndalen Samfunnshus",
     client: "Nedbrutt",
@@ -103,7 +103,7 @@ const PROJECTS = [
     services: ["Live Lighting design"],
     description: {
       no: "Konsertlys i flere sjangre, som metal, rock og punk",
-      en: "Concerts lights in multiple genres such as metal, rock and punk",
+      en: "Concert lighting across genres such as metal, rock and punk",
     },
     photos: 5,
     featured: true,
@@ -134,7 +134,7 @@ const PROJECTS = [
     category: "Theatre",
     services: ["Lighting design", "audio production", "technical project planning"],
     description: {
-      no: "Lysdesign og lydteknikk for første teaterproduksjonen til nedbrutt",
+      no: "Lysdesign og lydteknikk for første teaterproduksjonen til Nedbrutt",
       en: "Lighting design and audio design for Nedbrutt's first theatre production",
     },
     photos: 3,
@@ -144,10 +144,10 @@ const PROJECTS = [
 
   {
     id: "TKK",
-    title: "Glassverket musikkkorps",
+    title: "Glassverket musikkorps",
     year: 2024,
     venue: "Tangen kirke",
-    client: "Glassverket musikkkorps",
+    client: "Glassverket musikkorps",
     photographer: "", // who took the photos, e.g. "Ola Nordmann"
     category: "Concert",
     services: ["Live Lighting design"],
@@ -162,33 +162,33 @@ const PROJECTS = [
     id: "RHS",
     title: "Rocky Horror Show",
     year: 2026,
-    venue: "Mjøndalen Samfunnshus", // TODO
-    client: "Nedbrutt", // TODO
+    venue: "Mjøndalen Samfunnshus",
+    client: "Nedbrutt",
     photographer: "John-Olav Kvarme & Renate Eli Lillebuen Kvarme", // who took the photos, e.g. "Ola Nordmann"
     category: "Theatre",
     services: ["Lighting design"],
     description: {
-      no: "Fullstendig prosjektering og lysdesign av Rocky Horror Show", // TODO
-      en: "Full technical production and lighting design of Rocky Horror Show", // TODO
+      no: "Fullstendig prosjektering og lysdesign av Rocky Horror Show",
+      en: "Full technical production and lighting design of Rocky Horror Show",
     },
-    photos: 12, // put photos in images/projects/RHS/ as 1.jpg, 2.jpg ...
-    featured: true, // set to true once photos are added
+    photos: 17,
+    featured: true,
   },
   {
     id: "JulPaaManetoppen",
     title: "Jul på månetoppen",
     year: 2026,
-    venue: "Arbeideren i Hokksund", // TODO
-    client: "Hokksund Byteater Jr", // TODO
+    venue: "Arbeideren i Hokksund",
+    client: "Hokksund Byteater Jr",
     photographer: "", // who took the photos, e.g. "Ola Nordmann"
     category: "Theatre",
     services: ["Lighting design"],
     description: {
-      no: "Fullstendig prosjektering og lysdesign av Jul på månetoppen", // TODO
-      en: "Full Technical production and lighting design of jul på månetoppen", // TODO
+      no: "Fullstendig prosjektering og lysdesign av Jul på månetoppen",
+      en: "Full technical production and lighting design of Jul på månetoppen",
     },
-    photos: 12, // put photos in images/projects/JulPaaManetoppen/ as 1.jpg, 2.jpg ...
-    featured: false, // set to true once photos are added
+    photos: 14,
+    featured: true,
   },
 ];
 
